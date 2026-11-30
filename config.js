@@ -1,0 +1,1 @@
+window.TOGETHER_CONFIG = { supabaseUrl: '', supabaseKey: '', googleMapsKey: '' };
