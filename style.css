@@ -222,3 +222,11 @@ body:not(.map-active) .person .actions button:first-child{display:flex;align-ite
 body:not(.map-active) .person .actions button:first-child:after{content:'↗';display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#29343e;color:white;font-size:14px}
 body:not(.map-active) .person .actions .quick-message{border-radius:50%;background:#fff;box-shadow:0 2px 7px #2634430c}
 @media(prefers-reduced-motion:no-preference){body #nav button[data-page]{transition:background .22s,color .22s,transform .18s}body #nav button[data-page]:active{transform:scale(.91)}}
+
+body:not(.map-active) #account.avatar-only{width:42px;height:42px;min-height:42px;padding:3px;display:grid;place-items:center;border-radius:50%;flex-shrink:0}
+body:not(.map-active) #account.avatar-only .account-face{width:34px;height:34px;border-radius:50%}
+body:not(.map-active) #discover .filters>*:not([type=hidden]){appearance:none;-webkit-appearance:none;background:#f1f5f5;border:1px solid #e0e8e8;color:#34454b;font-size:12px;font-weight:600;text-align:left;padding:9px 23px 9px 11px;border-radius:100px;min-height:40px;line-height:20px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235b7378' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 9px center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body:not(.map-active) #discover #citySearch{background-color:#e4efed;border-color:#d4e4e0;color:#365b55}
+body:not(.map-active) #discover .switch button.selected{background:#e4efed;color:#365b55;box-shadow:none}
+body:not(.map-active) #cards .empty{background:#f5f8f7;border-color:#e5ece9;padding:12px 14px}
+body:not(.map-active) #cards .empty .primary{background:#e0ede8;color:#31584e;border:1px solid #d5e5de;box-shadow:none;min-height:36px}
