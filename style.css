@@ -163,3 +163,23 @@ body.map-active #nav button,body.map-active #nav small{color:#fff}body.map-activ
 .tour-stage{background:#526b70}.tour-nearby{background:#243b4266}.tour-drop,.tour-chat,.tour-circle{background:#f0f5f2c9;backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur)}
 #mapShell .maplibregl-ctrl-attrib{background:#263b42c9!important;color:white!important;width:auto!important;height:auto!important;min-width:0!important;padding:2px 5px!important}#mapShell .maplibregl-ctrl-attrib a{color:white!important}
 @media(prefers-reduced-motion:no-preference){.person,.chat-thread,nav button,.map-tools button{transition:background .2s,box-shadow .2s,transform .2s}.chat-thread:active,nav button:active{transform:scale(.97)}}
+
+/* White editorial surfaces outside the immersive map. */
+body:not(.map-active){--paper:#fff;--ink:#20262c;--muted:#69727b;--purple:#303b45;background:#fff!important}
+html:not(.map-active){background:#fff}
+body:not(.map-active) header{background:#ffffffd9;border-bottom:1px solid #eef0f2;box-shadow:none}
+body:not(.map-active) :is(.person,#profileForm,.my-profile-panel:not([hidden]),.empty,.total,#threads button){background:#fff;border:1px solid #e9edf0;box-shadow:0 5px 22px #23313d08}
+body:not(.map-active) :is(.filters button,.filters select,.switch){background:#f4f6f8;border:1px solid #e9edf0;box-shadow:none}
+body:not(.map-active) .switch button.selected{background:#fff;box-shadow:0 2px 8px #23313d0e}
+body:not(.map-active) :is(.primary,#detailBody .profile-message){border-radius:100px;background:linear-gradient(155deg,#46515c,#242d36);color:white;border:1px solid #ffffff25;box-shadow:inset 0 1px 0 #ffffff35,0 5px 12px #25313d20;min-height:44px}
+body:not(.map-active) :is(#account,#notificationBell){background:linear-gradient(145deg,#fff,#f0f3f5);border:1px solid #e7ebef;box-shadow:inset 0 1px 0 white,0 3px 10px #26344309;border-radius:100px}
+body:not(.map-active) #nav{background:#ffffffb8;border:1px solid #e6eaee;box-shadow:0 8px 32px #25313d16;backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}
+body:not(.map-active) #nav button.active{background:#29343e;color:#fff;border-radius:22px;box-shadow:inset 0 1px 0 #ffffff25,0 3px 9px #25313d20}
+body:not(.map-active) .chat-compose{background:#f5f7f9;border-color:#e7ebef}
+body:not(.map-active) .bubble:not(.mine){background:#f2f4f6;border-color:#eef0f2}
+body:not(.map-active) .bubble.mine{background:#303c47}
+body:not(.map-active) :is(dialog,.auth-sheet,#notificationPanel,.map-budget-sheet){background:#fffffff5;border-color:#e7ebef;color:#20262c}
+body:not(.map-active) .person .actions button:first-child{background:linear-gradient(145deg,#fff,#f0f3f6);border-color:#e5e9ed;box-shadow:0 2px 7px #25313d0b}
+body:not(.map-active) .person .actions :is(button:last-child,.quick-message){background:#f3f5f7;border-color:#e7ebef}
+body:not(.map-active) :is(button,input,select,textarea):focus-visible{outline:2px solid #8296a8;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){body:not(.map-active) button{transition:transform .16s ease,background .2s,box-shadow .2s}body:not(.map-active) button:active:not(:disabled){transform:scale(.97)}}
