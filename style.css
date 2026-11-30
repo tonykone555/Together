@@ -183,3 +183,24 @@ body:not(.map-active) .person .actions button:first-child{background:linear-grad
 body:not(.map-active) .person .actions :is(button:last-child,.quick-message){background:#f3f5f7;border-color:#e7ebef}
 body:not(.map-active) :is(button,input,select,textarea):focus-visible{outline:2px solid #8296a8;outline-offset:2px}
 @media(prefers-reduced-motion:no-preference){body:not(.map-active) button{transition:transform .16s ease,background .2s,box-shadow .2s}body:not(.map-active) button:active:not(:disabled){transform:scale(.97)}}
+
+/* Compact editorial layout: white space between content, not oversized controls. */
+body:not(.map-active):not(:has(#welcome:not([hidden]))) header{display:flex;justify-content:flex-start;gap:10px;padding:calc(env(safe-area-inset-top) + 8px) 16px 10px;border:0}
+body:not(.map-active):not(:has(#welcome:not([hidden]))) header .brand{margin-right:auto;font-size:26px;letter-spacing:-1.6px}
+body:not(.map-active) #account{padding:4px 9px 4px 4px;min-height:38px;font-size:12px;gap:5px}
+body:not(.map-active) #notificationBell{width:38px;height:38px;padding:7px;flex-shrink:0}
+body:not(.map-active) .account-face{width:27px;height:29px}
+#discover .intro{padding:12px 0 2px}#discover .intro h1{font-size:30px;letter-spacing:-1.1px;margin:0 0 3px}#discover .intro p{font-size:13px;margin:0 0 9px}
+body:not(.map-active) #discover .filters{margin:8px 0;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+body:not(.map-active) #discover .filters>*{min-width:0;width:100%;font-size:12px;padding:8px 9px;min-height:38px;border-radius:100px;box-shadow:none}
+body:not(.map-active) #discover .switch{margin:8px 0 12px;padding:3px;border-radius:100px}
+body:not(.map-active) #discover .switch button{padding:6px 10px;font-size:13px;min-height:34px;border-radius:100px}
+#discover .switch svg{width:17px;height:17px}
+.discover-results{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 8px}.discover-results #count{margin:0;font-size:12px;font-weight:600;color:#68727c;line-height:1.35}.discover-results #newDiscoverDrop{margin:0;padding:7px 13px;font-size:12px;min-height:34px;white-space:nowrap;box-shadow:none}
+body:not(.map-active) #cards .empty{padding:12px 14px;gap:4px;border-radius:18px;box-shadow:none;background:#f7f8f9}
+#cards .empty h3{font-size:16px;letter-spacing:-.3px}#cards .empty p{font-size:12px;line-height:1.4}#cards .empty button{font-size:12px;padding:7px 12px;min-height:32px;margin-top:3px}
+#cards .example-title{margin:4px 0 0;font-size:11px}
+body:not(.map-active) #nav{padding:4px;bottom:calc(8px + env(safe-area-inset-bottom));border-radius:24px}
+body:not(.map-active) #nav button{padding:6px 2px;gap:3px;border-radius:19px}body:not(.map-active) #nav svg{width:21px;height:21px}body:not(.map-active) #nav small{font-size:9px}
+body:not(.map-active) :is(#groups,#inbox,#profile)>h1{font-size:30px;letter-spacing:-1.1px;margin:8px 0}body:not(.map-active) :is(#groups,#inbox,#profile)>p{font-size:13px;margin:6px 0 14px}
+@media(max-width:600px){body:not(.map-active):not(:has(#welcome:not([hidden]))) main{padding-left:16px;padding-right:16px;padding-bottom:calc(92px + env(safe-area-inset-bottom))}#cards{gap:9px}#cards .person{border-radius:21px}#cards .person-body{padding:8px 10px}#cards .person h3{font-size:16px}#cards .person .tag{font-size:10px;margin:5px 0}}
