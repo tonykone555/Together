@@ -241,3 +241,21 @@ body.map-active .mapTray .person .actions button:first-child{background:transpar
 body.map-active .mapTray .person .actions button:first-child:after{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;color:#fff}
 
 .homes-wrap{padding:18px 16px 110px;max-width:760px;margin:auto}.homes-wrap h2{margin:0;font-size:25px}.homes-wrap p{color:#657371}.homes-wrap form{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}.homes-wrap form input,.homes-wrap form select{min-width:0;width:100%;box-sizing:border-box;border:0;border-radius:16px;background:#edf3f1;padding:13px;font-size:16px}.homes-wrap form button{grid-column:1/-1;border-radius:30px}.home-card{padding:12px 0 20px;border-bottom:1px solid #e8eeec;margin-bottom:12px}.home-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:20px}.home-gallery img{flex:0 0 100%;width:100%;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:start;border-radius:20px}.home-card h3{margin:12px 0 4px}.home-card details{margin:12px 0}.home-card a,.home-card button{display:inline-block;margin:8px 12px 0 0}.home-card button{border-radius:24px;background:#e4efed;color:#365b55;border:0;padding:10px 15px}
+
+/* Airy landing, seamless header and scroll reveal */
+body:not(.map-active) header{background:#fff!important;border-bottom:0!important;box-shadow:none!important;gap:12px}
+body:not(.map-active) header #account.avatar-only{width:44px!important;height:44px!important;min-width:44px!important;max-width:44px!important;min-height:44px!important;aspect-ratio:1!important;flex:0 0 44px!important;padding:3px!important;border-radius:50%!important;overflow:hidden!important;background:#f1f5f3!important;border:1px solid #e8eeeb!important;box-shadow:none!important}
+#account.avatar-only .account-face,#account.avatar-only .account-face img{width:100%!important;height:100%!important;aspect-ratio:1!important;border-radius:50%!important;object-fit:cover!important;overflow:hidden}
+#account.avatar-only .account-face{display:block!important}
+#welcome.welcome-tour{background:linear-gradient(180deg,#fff 0%,#fff 40%,#edf5f1 76%,#fff 100%)!important;padding-top:0!important;gap:16px}
+.original-entrance{isolation:isolate;border-radius:26px!important;background-image:linear-gradient(0deg,#233a39e8 0%,#293b3b85 38%,#ffffff00 76%),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85')!important;box-shadow:none!important}
+.original-entrance:after{content:"";position:absolute;inset:auto 0 0;height:32%;background:linear-gradient(0deg,#b9d8c83b,transparent);pointer-events:none;z-index:-1}
+.entrance-copy{position:relative;z-index:1}
+.entrance-copy #entranceStart,.entrance-copy #entranceHow{background:linear-gradient(145deg,#ffffffed,#e9f1edcf)!important;color:#263b38!important;border:1px solid #ffffffb8!important;box-shadow:0 4px 14px #182f3015!important;backdrop-filter:blur(20px);font-weight:600;min-height:48px}
+.entrance-copy #entranceHow{background:#f4faf15c!important;color:white!important;border-color:#ffffff8c!important;box-shadow:none!important}
+.tour-heading{padding-top:32px!important}.tour-heading h2{color:#304842!important}
+.tour-reveal-ready .tour-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.tour-reveal-ready .tour-reveal.is-visible{opacity:1;transform:none}
+.tour-step .step-visual{display:grid;place-items:center;width:60px;height:60px;border-radius:22px;background:linear-gradient(145deg,#fff,#e2efea);color:#52746b;margin:0 auto 16px;box-shadow:0 8px 24px #52746b12}
+.step-visual svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.tour-reveal-ready .tour-reveal{opacity:1!important;transform:none!important;transition:none!important}}
