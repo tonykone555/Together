@@ -127,3 +127,5 @@ input,select,textarea,#profileForm input,#profileForm select,#profileForm textar
 .person .actions .quick-message{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;padding:0;border-radius:50%;background:#e8eef4d9;color:#34404d;border:1px solid #fff;box-shadow:0 3px 12px #34404d15}.person .actions .quick-message:active{transform:scale(.94)}.person .actions{gap:5px;flex-wrap:wrap}
 
 [data-page="inbox"]{position:relative}.unread-badge:not([hidden]){position:absolute;top:2px;right:4px;min-width:17px;height:17px;padding:0 4px;display:grid;place-items:center;border-radius:20px;background:#c34e59;color:white;font-size:10px;font-weight:700;z-index:2;border:1px solid white}
+
+#detailBody .profile-message{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;margin:12px 0;padding:12px 18px;border-radius:28px;background:#34404d;color:#fff;border:1px solid #536474;font-weight:650;opacity:1}#detailBody .profile-message:disabled{background:#e2e7ec;color:#596674;border-color:#cdd5de;opacity:1}
