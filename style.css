@@ -132,3 +132,5 @@ input,select,textarea,#profileForm input,#profileForm select,#profileForm textar
 
 /* Keep map data credits visible without a floating information toggle. */
 .maplibregl-ctrl-attrib{background:rgba(255,255,255,.82)!important;border-radius:4px!important;padding:2px 5px!important;font-size:10px!important;line-height:14px!important;max-width:100%;margin:0!important}.maplibregl-ctrl-attrib .maplibregl-ctrl-attrib-inner{display:block!important;visibility:visible!important}.maplibregl-ctrl-attrib-button{display:none!important}.maplibregl-ctrl-attrib a{color:#394550!important}.maplibregl-ctrl-bottom-right{max-width:100%}
+
+.chat-thread,.chat-header-name{display:flex!important;align-items:center;gap:10px;text-align:left}.chat-avatar{display:inline-block;flex:0 0 38px;width:38px;height:44px;border-radius:13px;overflow:hidden;background:#e4e9ef}.chat-avatar img{width:100%;height:100%;object-fit:cover;display:block}.chat-text a,.chat-link-card{overflow-wrap:anywhere;text-decoration:underline}.chat-text a{color:inherit}
