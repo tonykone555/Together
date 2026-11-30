@@ -129,3 +129,6 @@ input,select,textarea,#profileForm input,#profileForm select,#profileForm textar
 [data-page="inbox"]{position:relative}.unread-badge:not([hidden]){position:absolute;top:2px;right:4px;min-width:17px;height:17px;padding:0 4px;display:grid;place-items:center;border-radius:20px;background:#c34e59;color:white;font-size:10px;font-weight:700;z-index:2;border:1px solid white}
 
 #detailBody .profile-message{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;margin:12px 0;padding:12px 18px;border-radius:28px;background:#34404d;color:#fff;border:1px solid #536474;font-weight:650;opacity:1}#detailBody .profile-message:disabled{background:#e2e7ec;color:#596674;border-color:#cdd5de;opacity:1}
+
+/* Keep map data credits visible without a floating information toggle. */
+.maplibregl-ctrl-attrib{background:rgba(255,255,255,.82)!important;border-radius:4px!important;padding:2px 5px!important;font-size:10px!important;line-height:14px!important;max-width:100%;margin:0!important}.maplibregl-ctrl-attrib .maplibregl-ctrl-attrib-inner{display:block!important;visibility:visible!important}.maplibregl-ctrl-attrib-button{display:none!important}.maplibregl-ctrl-attrib a{color:#394550!important}.maplibregl-ctrl-bottom-right{max-width:100%}
