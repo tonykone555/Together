@@ -204,3 +204,21 @@ body:not(.map-active) #nav{padding:4px;bottom:calc(8px + env(safe-area-inset-bot
 body:not(.map-active) #nav button{padding:6px 2px;gap:3px;border-radius:19px}body:not(.map-active) #nav svg{width:21px;height:21px}body:not(.map-active) #nav small{font-size:9px}
 body:not(.map-active) :is(#groups,#inbox,#profile)>h1{font-size:30px;letter-spacing:-1.1px;margin:8px 0}body:not(.map-active) :is(#groups,#inbox,#profile)>p{font-size:13px;margin:6px 0 14px}
 @media(max-width:600px){body:not(.map-active):not(:has(#welcome:not([hidden]))) main{padding-left:16px;padding-right:16px;padding-bottom:calc(92px + env(safe-area-inset-bottom))}#cards{gap:9px}#cards .person{border-radius:21px}#cards .person-body{padding:8px 10px}#cards .person h3{font-size:16px}#cards .person .tag{font-size:10px;margin:5px 0}}
+
+/* Sculpted orbit dock: icon lens and detached action. */
+body #nav:not([hidden]){display:flex;align-items:center;gap:3px;width:min(calc(100% - 88px),360px);left:calc(50% - 29px);padding:5px;border-radius:100px;bottom:calc(12px + env(safe-area-inset-bottom));overflow:visible}
+body #nav button[data-page]{flex:1;min-width:0;height:44px;padding:0;border-radius:100px;gap:0;position:relative;box-shadow:none;background:transparent}
+body #nav button[data-page] small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body #nav button[data-page] svg{width:23px;height:23px;stroke-width:1.65}
+body:not(.map-active) #nav{background:#ffffffc9;border:1px solid #e6eaed;box-shadow:0 6px 26px #26344317,inset 0 1px 0 white}
+body:not(.map-active) #nav button[data-page].active{background:linear-gradient(145deg,#e1e6ea,#f3f5f6);color:#202b34;box-shadow:inset 0 1px 1px #fff,0 2px 6px #2634430c}
+body.map-active #nav button[data-page].active{background:#ffffff36;color:white;box-shadow:inset 0 1px 0 #ffffff45}
+body #nav #dockDrop{position:absolute;left:calc(100% + 8px);top:50%;transform:translateY(-50%);width:52px;height:52px;min-width:52px;display:grid;place-items:center;padding:0;border-radius:50%;background:linear-gradient(145deg,#48545e,#202a33);color:white;border:1px solid #ffffff50;box-shadow:0 5px 16px #17263030,inset 0 1px 0 #ffffff45}
+body #nav #dockDrop svg{width:25px;height:25px}body #nav #dockDrop:active{transform:translateY(-50%) scale(.94)}
+body.map-active #nav #dockDrop{background:#24363dcc;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+body:not(.map-active) #discover .discover-results #newDiscoverDrop{display:none}
+body.map-active #newMapDrop{display:none}
+body:not(.map-active) .person .actions button:first-child{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:4px 5px 4px 10px;border-radius:100px;min-height:36px;font-size:11px}
+body:not(.map-active) .person .actions button:first-child:after{content:'↗';display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#29343e;color:white;font-size:14px}
+body:not(.map-active) .person .actions .quick-message{border-radius:50%;background:#fff;box-shadow:0 2px 7px #2634430c}
+@media(prefers-reduced-motion:no-preference){body #nav button[data-page]{transition:background .22s,color .22s,transform .18s}body #nav button[data-page]:active{transform:scale(.91)}}
