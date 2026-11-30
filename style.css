@@ -99,3 +99,6 @@ body:has(#welcome:not([hidden])) .tour-copy{background:transparent;border-radius
 /* Keep required data credits accessible without prominent library branding. */
 #map .maplibregl-ctrl-logo,.tour-map .maplibregl-ctrl-logo{display:none!important}
 #map .maplibregl-ctrl-attrib,.tour-map .maplibregl-ctrl-attrib{font-size:10px;background:rgba(255,255,255,.82);border-radius:12px;color:#444}
+
+/* Compact map credits: collapsed information control, expandable on tap. */
+.maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) .maplibregl-ctrl-attrib-inner{display:none!important}.maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show){min-width:24px;width:24px;height:24px;padding:0!important}.tour-demo{display:none!important}.tour-map .maplibregl-ctrl-bottom-right{z-index:5}.tour-stage{position:relative!important;top:auto!important}.tour-copy{position:relative!important}.tour-map .maplibregl-ctrl-attrib{max-width:90%}
