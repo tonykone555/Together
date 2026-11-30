@@ -271,3 +271,5 @@ body:not(.map-active) header #account.avatar-only{width:44px!important;height:44
 .scene-shield{z-index:2;left:calc(50% - 55px);top:22%;width:110px;animation:storyFloat 4s infinite}.scene-shield svg{width:100%;height:auto;filter:drop-shadow(0 8px 12px #426c6025)}
 @keyframes storyFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}@keyframes storyPulse{0%,100%{scale:1;opacity:1}50%{scale:1.07;opacity:.8}}
 .tour-step:not(.is-visible) .story-scene *{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.story-scene *{animation:none!important}}
+
+.homes-loading{display:grid;justify-items:center;gap:16px;padding:48px 20px;border-radius:24px;background:var(--paper);color:var(--ink)}.homes-loading:before{content:"";width:32px;height:32px;border:3px solid #8da99c55;border-top-color:#74978a;border-radius:50%;animation:homesSpin .8s linear infinite}@keyframes homesSpin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.homes-loading:before{animation:none}}
